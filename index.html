@@ -232,7 +232,7 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
   <header>
     <div class="intro">
       <h1>hi, I'm Jed.</h1>
-      <p>I'm a 4th year student studying computer science at University of Calgary. I like building things that real people end up using. Right now I'm looking for a Spring/Summer 2027 software engineering internship.</p>
+      <p>I'm a computer science student at University of Calgary. I like building things that real people end up using. Right now I'm looking for a Winter 2028 software engineering internship.</p>
       <span class="note">(I wrote this site by hand. no templates. please be nice about the CSS)</span>
       <div class="links">
         <a href="files/Jed_Cravalho_Resume.pdf">resume.pdf</a>
@@ -257,9 +257,8 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
 
   <h2>currently</h2>
   <dl class="now">
-    <dt>status</dt><dd><span class="status-dot" aria-hidden="true"></span>open to internships (SWE / cybersecurity / frontend / backend)</dd>
-    <dt>building</dt><dd>Forkast, a web app that decides what you should finally eat in a food court (Calgary Area Only)</dd>
-    <dt>school</dt><dd>BSc Computer Science, University of Calgary, graduating Dec 2028 · <b>3.83 GPA</b> · Jason Lang Scholarship (2x)</dd>
+    <dt>status</dt><dd><span class="status-dot" aria-hidden="true"></span>incoming Software Developer Intern at SeisWare (starting Jan 2027) · looking for Winter 2028 internships</dd>
+    <dt>school</dt><dd>BSc Computer Science, University of Calgary, graduating Dec 2028 · <b>3.76 GPA</b> · Jason Lang Scholarship (2x)</dd>
     <dt>classes</dt><dd>Artificial Intelligence, Computer Security</dd>
     <dt>reading</dt><dd><i>Project Hail Mary</i>, chapter 4</dd>
     <dt>coffee</dt><dd><span id="coffee" class="mono">37</span> cups since I started this site <button class="tiny" id="coffeeBtn" type="button">+1</button></dd>
@@ -271,31 +270,22 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
     <span class="note margin">money is stored as BigDecimal, never double. no rounding errors on my watch</span>
     <h3>Expense Tracker</h3>
     <div class="meta">Java 17 · JavaFX · REST API · SceneBuilder · 2026</div>
-    <p>A spending tracker with three ways in: a REST API, a web page, and a JavaFX desktop app. The core is plain Java with <mark>no external libraries at all</mark>. I used the JDK's built-in HTTP server and wrote my own small JSON parser. Expenses save to a CSV file with atomic writes, so a crash halfway through a save can't corrupt your data.</p>
-    <p>The web page is built entirely in Java with no JavaScript, just HTML forms. It uses the Post/Redirect/Get pattern so refreshing doesn't add the same expense twice, and it escapes user input so nobody can inject code. It has filters by category and date, monthly summaries, and a test suite.</p>
-    <p>The desktop app has a table of expenses, filters, and a pie chart of spending by category. I laid it out in SceneBuilder. Each layer only talks to the one below it, so <mark>the desktop app plugged into the existing code without changing a single line of it</mark>.</p>
+    <p>A spending tracker with three ways in: a REST API, a web page, and a JavaFX desktop app. The core is plain Java with <mark>no external libraries at all</mark>: the JDK's built-in HTTP server, my own small JSON parser, and CSV storage with atomic writes so a crash mid-save can't corrupt your data.</p>
+    <p>The web page is pure HTML forms using Post/Redirect/Get, with escaped input, filters, monthly summaries and a test suite. Each layer only talks to the one below it, so <mark>the desktop app plugged in without changing a single line of the existing code</mark>.</p>
     <span class="brk">[<a href="https://github.com/jcravalho/expense-tracker">code</a>]</span>
   </div>
 
   <div class="proj">
     <h3>OMG Gaming Platform</h3>
-    <div class="meta">Java · sockets · client-server · Mar–Apr 2025</div>
+    <div class="meta">Java · sockets · client-server · Mar–Apr 2025 · code private (course project)</div>
     <p>A multiplayer board game platform where several players connect to one host server and play together live. <mark>I built the networking layer</mark>, using sockets and client-server messages to keep everyone connected and in sync for the whole game.</p>
   </div>
 
   <div class="proj">
     <span class="note margin">-rw-r--r-- is now a language I speak fluently</span>
     <h3>POSIX Permissions Access Resolver</h3>
-    <div class="meta">Python · Linux security · Oct 2026</div>
+    <div class="meta">Python · Linux security · Oct 2026 · code private (course project)</div>
     <p>A Python tool that answers one question: can this user open this file? It checks the owner, group and other permission bits the same way Linux does when it decides whether to allow access.</p>
-  </div>
-
-  <div class="proj">
-    <span class="note margin">built because my friends and I spend 20 minutes deciding every single time</span>
-    <h3>Forkast <span class="mono" style="color:var(--pen)">in progress</span></h3>
-    <div class="meta">web app · Calgary only (for now) · 2026</div>
-    <p>A web app that decides what you should finally eat when you're standing in a food court. It only covers Calgary for now.</p>
-    <span class="brk">[coming soon]</span>
   </div>
 
   <div class="proj">
@@ -304,21 +294,25 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
     <div class="meta">web app · 9 languages · Calgary · Nov 2026</div>
     <p>A website that matches Calgary families with sports programs and the grants that help pay for them, <mark>in the language they actually speak</mark>. It works in English, Spanish, French, Tagalog, Vietnamese, Chinese, Punjabi, Arabic and Urdu.</p>
     <p>Parents answer 4 short questions (their child's age, the sport, and where they live) and see programs nearby plus the funding they could get, like City of Calgary Fee Assistance, KidSport, Canadian Tire Jumpstart and the Flames Sports Bank. It also tells them what papers to bring and connects them with a community helper who speaks their language. Free, no account needed, and it never asks for income papers.</p>
-    <p>We took <mark>3rd place and a $250 cheque</mark>.</p>
-    <span class="brk">[<a href="https://funny-cucurucho-efa242.netlify.app">live site (NOT WORKING, MOCKUP ONLY.)</a>]</span>
+    <p>I built the website itself, pairing with Claude to ship it before the deadline. We took <mark>3rd place and a $250 cheque</mark>.</p>
+    <span class="brk">[<a href="https://funny-cucurucho-efa242.netlify.app">live demo (front-end mockup)</a>]</span>
   </div>
 
   <h2>experience</h2>
   <table class="xp">
+    <tr>
+      <td>Jan 2027–</td>
+      <td><b>Software Developer Intern</b>, SeisWare, Calgary AB <span class="mono" style="color:var(--pen)">incoming</span><br>SeisWare makes geoscience software for oil and gas exploration. I'm joining the dev team in January. More here once I have stories I'm allowed to tell.</td>
+    </tr>
     <tr>
       <td>2025–now</td>
       <td><b>Club Member</b>, The Cybersecurity Club<br>I attend club meetings when I can. Hoping to make more friends.</td>
     </tr>
     <tr>
       <td>2023–now</td>
-      <td><b>Footwear Lead</b>, Under Armour, Rocky View AB<br>I sell shoes to people in order to pay off my student loans. Along the way:
+      <td><b>Teammate</b> (part-time), Under Armour, Rocky View AB<br>I sell shoes to people in order to pay off my student loans. I was Footwear Lead until Dec 2026, then stepped back to part-time to make room for my internship. As lead:
         <ul>
-          <li>Lead a team of 8 associates. Better stockroom organization made the department <b>15% more efficient</b> and cut restock time.</li>
+          <li>Led a team of 8 associates. Better stockroom organization made the department <b>15% more efficient</b> and cut restock time.</li>
           <li><mark>Top footwear sales in the region for 7 months in a row</mark>, from studying sales trends and rearranging the floor layout to match.</li>
         </ul>
       </td>
@@ -327,15 +321,16 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
 
   <h2>skills, honestly</h2>
   <ul>
-    <li><b>Comfortable:</b> Java, Python, C, SQL, Git, Linux, Docker</li>
+    <li><b>Comfortable:</b> Java, Python, C, Git, Linux</li>
     <li><b>Security &amp; networking:</b> socket programming, client-server architecture, cryptographic hashing and MACs, block cipher modes (CBC, CTR), POSIX file permissions, authentication systems, secure coding</li>
-    <li><b>Also used:</b> JavaFX, Keras</li>
-    <li><b>Getting there:</b> TypeScript, AWS, Rust</li>
+    <li><b>Also used:</b> JavaFX, Keras, SQL, Docker</li>
+    <li><b>Getting there:</b> AWS, Rust</li>
     <li><b>Learning:</b> Machine Learning (it's going okay), JavaScript (it's going less okay)</li>
   </ul>
 
   <h2>site changelog</h2>
   <ul class="changelog">
+    <li><b>v0.5</b> new internship, new hackathon cheque. food court app retired.</li>
     <li><b>v0.4</b> added some secrets. don't tell anyone.</li>
     <li><b>v0.3</b> dark mode, because my friend said my site "burned his eyes" at 2am</li>
     <li><b>v0.2</b> learned what flexbox is. redid everything.</li>
@@ -344,7 +339,7 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
 
   <footer>
     <div>you are visitor <span class="counter" id="counter">000000</span> <span title="there is no backend. this number is made up. I'm a student.">(?)</span></div>
-    <div>last updated nov 20 2026, 2:47am · best viewed on any screen · <button class="tiny" id="lights" type="button">lights</button></div>
+    <div>last updated dec 13 2026, 2:47am · best viewed on any screen · <button class="tiny" id="lights" type="button">lights</button></div>
     <div id="secrets">psst. there are 6 secrets on this page. found: <b id="found">0</b>/6</div>
   </footer>
 </div>
@@ -497,7 +492,7 @@ body.y2k .uc { animation: blink 0.8s steps(1) infinite; }
 
   var FILES = {
     "about.txt": "cs student @ university of calgary.\nlikes: backends, cybersec, good error messages.\ndislikes: flaky tests, popcorn (lying, I love popcorn).",
-    "projects.txt": "omg-gaming        multiplayer, sockets, java\nposix-resolver    can you open this file? python decides\nexpense-tracker   0 weekly users\nforkast          0 weekly users\nopenplay-yyc      3rd place, Experience Ventures Hackathon 2026",
+    "projects.txt": "omg-gaming        multiplayer, sockets, java\nposix-resolver    can you open this file? python decides\nexpense-tracker   0 weekly users\nopenplay-yyc      3rd place, Experience Ventures Hackathon 2026",
     "resume.txt": "the real one is resume.pdf on the main page.\nthe short version: I ship things and I write about the bugs.",
     ".secret": "there's nothing here. or is there. (try 'sudo hire-me')"
   };
